@@ -3,7 +3,8 @@
 A convincing **Grand Theft Auto VI** early-build/recompiler prank launcher built with Python, Pygame, and OpenCV. Designed to trick friends and family into thinking you have a leaked Xbox Series X (`Scarlett`) build running on PC—complete with a Rockstar loading screen, Chapter 1 gameplay (up to Brian and Jason on the boat), a live fake debug/recompiler overlay, and a realistic shader crash at the end.
 
 ---
-
+# Danz210Coderlr OR Sumpagekker IS Mr. Havish Waghmare | He Is The Person Behind This Project! Thanks
+---
 ## How the Prank Works
 
 1. **Disguised Asset Archive (`.rpf`):**  
